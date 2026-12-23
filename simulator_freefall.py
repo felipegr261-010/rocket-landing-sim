@@ -23,4 +23,4 @@ while history[-1][0] > 0:  # Continue until the rocket hits the ground
 time = (len(history) - 1) * dt
 print(f"Rocket hit the ground after {time:.2f} seconds")
 print(
-    f"The final state is {history[-1][0]:.2f} meters, {history[-1][1]:.2f} m/s,")
+    f"The final state is {history[-1][0]:.2f} meters, {history[-1][1]:.2f} m/s")
